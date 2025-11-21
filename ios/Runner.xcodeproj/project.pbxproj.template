@@ -1,0 +1,28 @@
+// This is a template for the Xcode project file
+// When setting up the project in Xcode, you need to:
+//
+// 1. Add the CouplesCanvasWidget extension target:
+//    - File > New > Target > Widget Extension
+//    - Name it "CouplesCanvasWidget"
+//    - Uncheck "Include Configuration Intent"
+//
+// 2. Configure App Groups:
+//    - Select the Runner target
+//    - Go to Signing & Capabilities
+//    - Click "+ Capability" and add "App Groups"
+//    - Add group: "group.couplescanvas"
+//    - Repeat for the CouplesCanvasWidget target
+//
+// 3. Link the widget files:
+//    - Add CouplesCanvasWidget.swift to the widget target
+//    - Ensure Info.plist is in the widget target
+//
+// 4. Set deployment target to iOS 14.0 or higher for both targets
+//
+// 5. Add GoogleService-Info.plist to the Runner target
+//    (Download from Firebase Console)
+//
+// This configuration enables:
+// - Widget to read data from the Flutter app via shared UserDefaults
+// - Proper code signing for both app and widget
+// - Firebase integration
